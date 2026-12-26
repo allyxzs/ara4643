@@ -1,0 +1,10 @@
+name: ara4643
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Circuits & Soldering Guide — Interactive circuits & soldering guide with educational guidance, myths and truths and FAQs (ARA 4643, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4643:
+    main: src/main.cr
